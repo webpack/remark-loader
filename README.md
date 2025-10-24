@@ -313,7 +313,7 @@ This project was inspired the following open source work:
 
 ### Markdown to HTML
 
-To get HTML, you need to add [`remark-html`](https://github.com/wooorm/remark-html) to the remark plugins and add [`html-loader`](https://github.com/webpack-contrib/html-loader) to your `webpack.config.js`
+To get HTML, you need to add [`remark-html`](https://github.com/wooorm/remark-html) to the remark plugins and add [`html-loader`](https://github.com/webpack/html-loader) to your `webpack.config.js`
 
 ```js
 import md from "markdown-file.md";
@@ -396,10 +396,10 @@ If you're new here, please take a moment to review our contributing guidelines b
 [npm-url]: https://npmjs.com/package/remark-loader
 [node]: https://img.shields.io/node/v/remark-loader.svg
 [node-url]: https://nodejs.org
-[tests]: https://github.com/webpack-contrib/remark-loader/workflows/remark-loader/badge.svg
-[tests-url]: https://github.com/webpack-contrib/remark-loader/actions
-[cover]: https://codecov.io/gh/webpack-contrib/remark-loader/branch/master/graph/badge.svg
-[cover-url]: https://codecov.io/gh/webpack-contrib/remark-loader
+[tests]: https://github.com/webpack/remark-loader/workflows/remark-loader/badge.svg
+[tests-url]: https://github.com/webpack/remark-loader/actions
+[cover]: https://codecov.io/gh/webpack/remark-loader/branch/main/graph/badge.svg
+[cover-url]: https://codecov.io/gh/webpack/remark-loader
 [discussion]: https://img.shields.io/github/discussions/webpack/webpack
 [discussion-url]: https://github.com/webpack/webpack/discussions
 [size]: https://packagephobia.now.sh/badge?p=remark-loader
