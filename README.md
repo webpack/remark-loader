@@ -1,3 +1,5 @@
+# Deprecated, please see - https://github.com/webpack/webpack/tree/main/examples/markdown
+
 <div align="center">
   <a href="https://github.com/webpack/webpack">
     <img width="200" height="200" src="https://webpack.js.org/assets/icon-square-big.svg">
